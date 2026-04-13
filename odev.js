@@ -4,10 +4,10 @@ import"./assets/modulepreload-polyfill-B5Qt9EMX.js";import{S as h,i as n}from"./
         <img class="gallery-image" src="${r}" alt="${t}" />
       </a>
       <div class="info">
-        <p><b>Likes:</b> ${e}</p>
-        <p><b>Views:</b> ${s}</p>
-        <p><b>Comments:</b> ${o}</p>
-        <p><b>Downloads:</b> ${m}</p>
+        <p><b>Likes</b> ${e}</p>
+        <p><b>Views</b> ${s}</p>
+        <p><b>Comments</b> ${o}</p>
+        <p><b>Downloads</b> ${m}</p>
       </div>
     </li>
   `}
